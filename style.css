@@ -1,0 +1,95 @@
+body {
+  background-color: #121212;
+  color: #ddd;
+  font-family: "Poppins", sans-serif;
+}
+
+.text-gold {
+  color: #d4af37 !important;
+}
+
+.btn-gold {
+  background-color: #d4af37;
+  border: none;
+  color: #000;
+  transition: 0.3s;
+}
+
+.btn-gold:hover {
+  background-color: #b8962e;
+  color: #fff;
+}
+
+.hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+  height: 100vh;
+}
+
+.nav-link:hover {
+  color: #d4af37 !important;
+}
+
+.feature-box {
+  background: #1e1e1e;
+  color: #ccc;
+  transition: 0.3s ease;
+}
+
+.feature-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(212, 175, 55, 0.2);
+}
+
+.card {
+  background: #1c1c1c;
+  border: 1px solid #2c2c2c;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(255, 255, 255, 0.2);
+}
+
+.card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.footer {
+  background: #000;
+}
+
+.btn-fav {
+  background-color: #d4af37;
+  color: #000;
+  border: none;
+}
+
+.btn-fav:hover {
+  background-color: #b8962e;
+  color: #fff;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer {
+  margin-top: auto;
+}
+
+.search-produk {
+  display: flex;
+  width: 250px;
+  border: none;
+  height: 70px;
+  line-height: 200px;
+}
